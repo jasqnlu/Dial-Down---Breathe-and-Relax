@@ -8,15 +8,18 @@ final class MuscleRevealUITest: XCTestCase {
     func testMuscleLayerRevealOnTap() {
         let app = XCUIApplication()
         app.launchArguments += [
-            "-hasCompletedOnboarding", "YES",
+            "-carousel.paused", "YES", "-appLanguage", "en", "-hasCompletedOnboarding", "YES",
             "-hasSeenAppGuide", "YES",
             "-auth.isSignedIn", "YES",
             "-auth.provider", "guest",
         ]
+        // Body lives behind the Exercises tab's Areas / Body switch; this opens
+        // it on Body without tapping (a tap would save the choice for later tests).
+        app.launchArguments += ["-exercisesMode", "body"]
         app.launch()
 
         // Body tab.
-        let bodyTab = app.descendants(matching: .any)["Body"].firstMatch
+        let bodyTab = app.buttons["Exercises"].firstMatch
         XCTAssertTrue(bodyTab.waitForExistence(timeout: 15), "Body tab not found")
         bodyTab.tap()
         sleep(6) // 3D model loads off-main

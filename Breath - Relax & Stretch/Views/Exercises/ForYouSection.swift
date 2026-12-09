@@ -6,27 +6,11 @@ import Combine
 struct ForYouCard: View {
     let exercise: Exercise
 
+    // Same tile as every exercise grid (ExerciseTileCard), at a fixed row
+    // width, so "For You" cards match tiles elsewhere in the app.
     var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            let category = ExerciseCategory.primary(for: exercise.targetBodyParts)
-            PoseGlyphIcon(exercise: exercise, category: category, size: 96)
-                .frame(maxWidth: .infinity)
-                .frame(height: 110)
-
-            Text(exercise.name)
-                .font(.luminaLabel)
-                .foregroundStyle(Color.luminaOnSurface)
-                .lineLimit(2)
-                .multilineTextAlignment(.leading)
-                .fixedSize(horizontal: false, vertical: true)
-
-            Text("\(exercise.durationFormatted) · \(exercise.type.rawValue)")
-                .font(.luminaCaption)
-                .foregroundStyle(Color.luminaOnSurfaceVariant)
-        }
-        .frame(width: 128)
-        .padding(8)
-        .luminaCard(padding: 0)
+        ExerciseTileCard(exercise: exercise)
+            .frame(width: ExerciseTileCard<EmptyView>.rowWidth)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(accessibilityLabel(for: exercise))
     }
@@ -39,17 +23,43 @@ struct ForYouCard: View {
 
 // MARK: - Premade routine card
 
+extension PremadeRoutine {
+    /// This routine's icon-circle pastel. Picked by position in
+    /// `PremadeRoutine.all` (not a title hash) so neighbouring routines never
+    /// share a color; falls back to the title hash for routines not in `all`.
+    var pastel: Color {
+        guard let index = PremadeRoutine.all.firstIndex(where: { $0.id == id }) else {
+            return Color.pastel(for: title)
+        }
+        let order: [Color] = [.pastelMint, .pastelPeach, .pastelLavender, .pastelYellow,
+                              .pastelBlue, .pastelPink, .pastelOlive]
+        return order[index % order.count]
+    }
+}
+
 struct PremadeRoutineCard: View {
     let routine: PremadeRoutine
     let meta: (count: Int, minutes: Int)?
 
+    // A graphite tile matching Today's hero card: pastel only in the icon
+    // circle (stable per routine title), white title, muted meta line, and
+    // a small arrow button echoing the hero's Customize circle.
     var body: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            Image(systemName: routine.icon)
-                .font(.system(size: 17, weight: .medium))
-                .foregroundStyle(Color.luminaPrimary)
-                .frame(width: 40, height: 40)
-                .background(Color.luminaMintTint, in: Circle())
+        VStack(alignment: .leading, spacing: 0) {
+            HStack(alignment: .top) {
+                LuminaIconBadge(systemName: routine.icon,
+                                tint: routine.pastel,
+                                size: 44)
+                Spacer(minLength: 0)
+                Image(systemName: "arrow.up.right")
+                    .font(.system(size: 11, weight: .bold))
+                    .foregroundStyle(Color.luminaOnSurfaceVariant)
+                    .frame(width: 26, height: 26)
+                    .background(Color.luminaContainer, in: Circle())
+                    .accessibilityHidden(true)
+            }
+
+            Spacer(minLength: 14)
 
             Text(routine.title)
                 .font(.luminaCardTitle)
@@ -58,19 +68,19 @@ struct PremadeRoutineCard: View {
                 .multilineTextAlignment(.leading)
                 .fixedSize(horizontal: false, vertical: true)
 
-            if let meta {
-                Text("\(meta.count) exercise\(meta.count == 1 ? "" : "s") · \(meta.minutes) min")
-                    .font(.luminaCaption)
-                    .foregroundStyle(Color.luminaOnSurfaceVariant)
-            } else {
-                Text("Unavailable")
-                    .font(.luminaCaption)
-                    .foregroundStyle(Color.luminaOnSurfaceVariant)
+            Group {
+                if let meta {
+                    Text("\(meta.count) exercise\(meta.count == 1 ? "" : "s") · \(meta.minutes) min")
+                } else {
+                    Text("Unavailable")
+                }
             }
+            .font(.luminaCaption)
+            .foregroundStyle(Color.luminaOnSurfaceVariant)
+            .padding(.top, 4)
         }
-        .padding(12)
-        .frame(width: 132, alignment: .leading)
-        .luminaCard(padding: 0)
+        .frame(width: 122, height: 130, alignment: .topLeading)
+        .luminaCard(padding: 14)
     }
 }
 
@@ -114,7 +124,10 @@ struct RecommendedCarousel: View {
             }
         }
         .onReceive(advance) { _ in
-            guard !reduceMotion, items.count > 1 else { return }
+            // UI tests launch with `-carousel.paused YES`: XCUITest waits for animations to
+            // finish before every step, and one every 4 s can stall it for many minutes.
+            guard !reduceMotion, items.count > 1,
+                  !UserDefaults.standard.bool(forKey: "carousel.paused") else { return }
             withAnimation(.easeInOut(duration: 0.5)) {
                 index = (index + 1) % items.count
             }

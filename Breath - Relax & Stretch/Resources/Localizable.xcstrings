@@ -4,6 +4,397 @@
     "" : {
 
     },
+    "%lld exercises in your routine" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld exercise in your routine"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld exercises in your routine"
+                }
+              }
+            }
+          }
+        },
+        "es" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld ejercicio en tu rutina"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld ejercicios en tu rutina"
+                }
+              }
+            }
+          }
+        },
+        "fr" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld exercice dans ta routine"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld exercices dans ta routine"
+                }
+              }
+            }
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你的套路里有 %lld 个动作"
+          }
+        }
+      }
+    },
+    "%lld exercises · %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld exercise · %@"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld exercises · %@"
+                }
+              }
+            }
+          }
+        },
+        "es" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld ejercicio · %@"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld ejercicios · %@"
+                }
+              }
+            }
+          }
+        },
+        "fr" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld exercice · %@"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld exercices · %@"
+                }
+              }
+            }
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 个动作 · %@"
+          }
+        }
+      }
+    },
+    "Add" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añadir"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "添加"
+          }
+        }
+      }
+    },
+    "Cleared. What would you like to start with?" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listo, vacía. ¿Con qué quieres empezar?"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "C'est vidé. Par quoi veux-tu commencer ?"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已清空。想从什么开始？"
+          }
+        }
+      }
+    },
+    "Exit full screen" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salir de pantalla completa"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quitter le plein écran"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "退出全屏"
+          }
+        }
+      }
+    },
+    "Full screen" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pantalla completa"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plein écran"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "全屏"
+          }
+        }
+      }
+    },
+    "Nothing in your routine matches that." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nada en tu rutina coincide con eso."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rien dans ta routine ne correspond."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你的套路里没有符合的动作。"
+          }
+        }
+      }
+    },
+    "Open Ask Dial Down" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir Pregunta a Dial Down"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir Demander à Dial Down"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "打开询问 Dial Down"
+          }
+        }
+      }
+    },
+    "Removed %@." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quitado: %@."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retiré : %@."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已移除%@。"
+          }
+        }
+      }
+    },
+    "Shrink" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reducir"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réduire"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "缩小"
+          }
+        }
+      }
+    },
+    "Swapped %@ for %@." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cambié %1$@ por %2$@."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ remplacé par %2$@."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已把%1$@换成%2$@。"
+          }
+        }
+      }
+    },
+    "Your routine" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tu rutina"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ta routine"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你的套路"
+          }
+        }
+      }
+    },
+    "Your routine is now %@ long." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tu rutina ahora dura %@."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ta routine dure maintenant %@."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你的套路现在是 %@。"
+          }
+        }
+      }
+    },
+    "· %@" : {
+      "comment" : "The duration of the exercise,",
+      "isCommentAutoGenerated" : true
+    },
+    "· %lld min" : {
+      "comment" : "A label showing the duration of a breathing session. The argument is the number of minutes in the session.",
+      "isCommentAutoGenerated" : true
+    },
     "\"%@\" will be permanently deleted. This can't be undone." : {
       "comment" : "A confirmation dialog message for deleting a routine. The argument is the name of the routine to be deleted.",
       "isCommentAutoGenerated" : true,
@@ -134,6 +525,28 @@
         }
       }
     },
+    "%@ · L + R" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · I + D"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · G + D"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · 左 + 右"
+          }
+        }
+      }
+    },
     "%@ %lld levels since first check-in" : {
       "comment" : "A label that describes a progress chart that shows no change in levels since the first check-in.",
       "isCommentAutoGenerated" : true,
@@ -160,6 +573,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "自首次打卡以来%@了%lld级"
+          }
+        }
+      }
+    },
+    "%@ %llds" : {
+      "comment" : "A label that displays a breath phase and the duration of that phase. The first argument is the breath phase. The second argument is the duration of the breath phase.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$llds"
           }
         }
       }
@@ -338,6 +763,18 @@
         }
       }
     },
+    "%@: %@" : {
+      "comment" : "A date and whether a session was completed.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: %2$@"
+          }
+        }
+      }
+    },
     "%@. %@" : {
       "comment" : "Combine the title and subtitle to create a single, accessible label for the view.",
       "isCommentAutoGenerated" : true,
@@ -476,6 +913,10 @@
         }
       }
     },
+    "%lld badges" : {
+      "comment" : "A badge count. The argument is the number of badges.",
+      "isCommentAutoGenerated" : true
+    },
     "%lld day streak · %lld min" : {
       "comment" : "A row of text that shows a user's streak and total minutes.",
       "isCommentAutoGenerated" : true,
@@ -508,6 +949,7 @@
     },
     "%lld day streak · %lld pts" : {
       "comment" : "A description of a user's streak and total points.",
+      "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "en" : {
@@ -705,6 +1147,7 @@
     },
     "%lld EXERCISE%@ · %lld MIN" : {
       "comment" : "A title that shows the number of exercises and total duration of the picked exercises.",
+      "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "en" : {
@@ -923,6 +1366,14 @@
         }
       }
     },
+    "%lld streak savers" : {
+      "comment" : "A label displaying the number of streak savers the user has. The number is dynamic.",
+      "isCommentAutoGenerated" : true
+    },
+    "%lld total" : {
+      "comment" : "A count of the total number of exercises.",
+      "isCommentAutoGenerated" : true
+    },
     "%lldm" : {
       "comment" : "A label that shows the duration of a session in minutes. The argument is the number of minutes",
       "isCommentAutoGenerated" : true,
@@ -1065,8 +1516,17 @@
         }
       }
     },
+    "+%lld more" : {
+      "comment" : "A row below the numbered exercise rows in the mini routine review view, showing that there are more exercises hidden.",
+      "isCommentAutoGenerated" : true
+    },
+    "×%lld" : {
+      "comment" : "A count of the number of exercises of a given type in a routine.",
+      "isCommentAutoGenerated" : true
+    },
     "🔥" : {
       "comment" : "A fire emoji.",
+      "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "es" : {
@@ -1088,6 +1548,10 @@
           }
         }
       }
+    },
+    "0" : {
+      "comment" : "The number of minutes of exercise time.",
+      "isCommentAutoGenerated" : true
     },
     "3D Model Unavailable" : {
       "comment" : "A title for a view that indicates that a 3D model is unavailable.",
@@ -1463,6 +1927,29 @@
         }
       }
     },
+    "Added %@." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añadido: %@."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouté : %@."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已添加 %@。"
+          }
+        }
+      }
+    },
     "All Time" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -1505,6 +1992,50 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "所有类型"
+          }
+        }
+      }
+    },
+    "Allow microphone access in Settings to talk to Dial Down." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permite el acceso al micrófono en Ajustes para hablar con Dial Down."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autorisez l’accès au micro dans Réglages pour parler à Dial Down."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请在“设置”中允许访问麦克风，即可与 Dial Down 对话。"
+          }
+        }
+      }
+    },
+    "Allow speech recognition in Settings to talk to Dial Down." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permite el reconocimiento de voz en Ajustes para hablar con Dial Down."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autorisez la reconnaissance vocale dans Réglages pour parler à Dial Down."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请在“设置”中允许语音识别，即可与 Dial Down 对话。"
           }
         }
       }
@@ -1557,24 +2088,24 @@
         }
       }
     },
-    "Announces exercise names and breathing phases aloud during sessions. Auto-skip jumps straight into each exercise without the 3-2-1 countdown." : {
+    "Announces exercise names and breathing phases aloud during sessions. Breathing sounds play a soft tone at each inhale, hold and exhale in the Breathe tab. Auto-skip jumps straight into each exercise without the 3-2-1 countdown." : {
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Anuncia en voz alta los nombres de los ejercicios y las fases de respiración durante las sesiones. Omitir automáticamente salta directo a cada ejercicio sin la cuenta regresiva 3-2-1."
+            "value" : "Anuncia en voz alta los nombres de los ejercicios y las fases de respiración durante las sesiones. Los sonidos de respiración tocan un tono suave en cada inhalación, pausa y exhalación en la pestaña Respirar. Omitir automáticamente salta directo a cada ejercicio sin la cuenta regresiva 3-2-1."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Annonce à voix haute les noms des exercices et les phases de respiration pendant les séances. Le saut automatique passe directement à chaque exercice sans le compte à rebours 3-2-1."
+            "value" : "Annonce à voix haute les noms des exercices et les phases de respiration pendant les séances. Les sons de respiration jouent une note douce à chaque inspiration, pause et expiration dans l’onglet Respirer. Le saut automatique passe directement à chaque exercice sans le compte à rebours 3-2-1."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在训练过程中语音播报动作名称和呼吸阶段。自动跳过将直接开始每个动作，不再显示3-2-1倒计时。"
+            "value" : "在训练过程中语音播报动作名称和呼吸阶段。呼吸提示音会在“呼吸”标签页中的每次吸气、屏息和呼气时播放柔和的提示音。自动跳过将直接开始每个动作，不再显示3-2-1倒计时。"
           }
         }
       }
@@ -1626,6 +2157,10 @@
           }
         }
       }
+    },
+    "Areas" : {
+      "comment" : "The name of the first option in the exercises mode switch.",
+      "isCommentAutoGenerated" : true
     },
     "Armed, tap again to confirm" : {
       "comment" : "A label that reads \"Armed, tap again to confirm\" when a",
@@ -1694,6 +2229,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "排列置顶日程的顺序"
+          }
+        }
+      }
+    },
+    "Ask Dial Down" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pregunta a Dial Down"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demander à Dial Down"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "询问 Dial Down"
           }
         }
       }
@@ -2005,8 +2562,29 @@
         }
       }
     },
+    "biceps" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "bíceps"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "biceps"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "肱二头肌"
+          }
+        }
+      }
+    },
     "Body" : {
-      "extractionState" : "stale",
       "localizations" : {
         "es" : {
           "stringUnit" : {
@@ -2123,6 +2701,7 @@
     },
     "Breath" : {
       "comment" : "The name of the app.",
+      "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "es" : {
@@ -2170,7 +2749,6 @@
       }
     },
     "Breathe" : {
-      "extractionState" : "stale",
       "localizations" : {
         "es" : {
           "stringUnit" : {
@@ -2238,6 +2816,50 @@
         }
       }
     },
+    "Breathing Sounds" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonidos de respiración"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sons de respiration"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "呼吸提示音"
+          }
+        }
+      }
+    },
+    "Browse %@ stretches" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ver estiramientos de %@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voir les étirements : %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浏览%@拉伸动作"
+          }
+        }
+      }
+    },
     "Browse animated demos with clear, step-by-step instructions." : {
       "localizations" : {
         "es" : {
@@ -2280,6 +2902,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "浏览动作"
+          }
+        }
+      }
+    },
+    "Browse stretches" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ver estiramientos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voir les étirements"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "浏览拉伸动作"
           }
         }
       }
@@ -2329,6 +2973,10 @@
           }
         }
       }
+    },
+    "Build your own from your favorite exercises, or save a premade one above." : {
+      "comment" : "A description of how to create a routine.",
+      "isCommentAutoGenerated" : true
     },
     "Build your routine" : {
       "localizations" : {
@@ -2468,6 +3116,28 @@
         }
       }
     },
+    "Call emergency services" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Llamar a emergencias"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appeler les urgences"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拨打紧急电话"
+          }
+        }
+      }
+    },
     "Calm your nervous system in minutes" : {
       "localizations" : {
         "es" : {
@@ -2513,6 +3183,50 @@
         }
       }
     },
+    "calves" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "pantorrillas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "mollets"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "小腿"
+          }
+        }
+      }
+    },
+    "Can't sleep" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No puedo dormir"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je n'arrive pas à dormir"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "睡不着"
+          }
+        }
+      }
+    },
     "Cancel" : {
       "localizations" : {
         "es" : {
@@ -2534,6 +3248,10 @@
           }
         }
       }
+    },
+    "Cancel voice setup" : {
+      "comment" : "A button label that cancels the voice setup process.",
+      "isCommentAutoGenerated" : true
     },
     "Caution" : {
       "comment" : "A heading for a caution message.",
@@ -2695,6 +3413,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "打卡"
+          }
+        }
+      }
+    },
+    "chest" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "pecho"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "poitrine"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "胸部"
           }
         }
       }
@@ -3000,6 +3740,28 @@
         }
       }
     },
+    "core" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "core"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tronc"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心"
+          }
+        }
+      }
+    },
     "Core" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -3116,6 +3878,10 @@
         }
       }
     },
+    "Create a Routine" : {
+      "comment" : "A button that creates a new routine.",
+      "isCommentAutoGenerated" : true
+    },
     "Create a routine first, or start this as a mini-routine instead." : {
       "comment" : "A description of the content unavailable state.",
       "isCommentAutoGenerated" : true,
@@ -3189,6 +3955,7 @@
     },
     "Create your own routine from your favorite exercises." : {
       "comment" : "A description of the content of the \"Browse\" screen.",
+      "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "es" : {
@@ -3601,6 +4368,10 @@
         }
       }
     },
+    "Dial Down" : {
+      "comment" : "The name of the app.",
+      "isCommentAutoGenerated" : true
+    },
     "Dial Down – Breathe and Relax" : {
       "comment" : "The title of the app.",
       "isCommentAutoGenerated" : true,
@@ -3644,6 +4415,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "横膈膜呼吸，加深放松并释放紧张感。"
+          }
+        }
+      }
+    },
+    "Dictate" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dictar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dicter"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "语音输入"
           }
         }
       }
@@ -3806,6 +4599,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "双击查看另一条小知识"
+          }
+        }
+      }
+    },
+    "Double-tap to type. Hold to speak." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toca dos veces para escribir. Mantén pulsado para hablar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Touchez deux fois pour écrire. Maintenez pour parler."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "轻点两下以输入。按住以说话。"
           }
         }
       }
@@ -4228,6 +5043,10 @@
         }
       }
     },
+    "Exercises view" : {
+      "comment" : "A label for the exercises mode switch.",
+      "isCommentAutoGenerated" : true
+    },
     "Exhale" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -4343,6 +5162,50 @@
         }
       }
     },
+    "eyes" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ojos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "yeux"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "眼睛"
+          }
+        }
+      }
+    },
+    "feet" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "pies"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "pieds"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "双脚"
+          }
+        }
+      }
+    },
     "Female" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -4365,6 +5228,9 @@
           }
         }
       }
+    },
+    "Fewer rounds" : {
+
     },
     "Filter" : {
       "comment" : "A button that filters exercises by type.",
@@ -4485,7 +5351,6 @@
       }
     },
     "For You" : {
-      "extractionState" : "stale",
       "localizations" : {
         "es" : {
           "stringUnit" : {
@@ -4503,6 +5368,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "为你推荐"
+          }
+        }
+      }
+    },
+    "forearms" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "antebrazos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "avant-bras"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "前臂"
           }
         }
       }
@@ -4607,6 +5494,32 @@
         }
       }
     },
+    "Getting voice ready…" : {
+      "comment" : "The text that appears when the app is waiting for",
+      "isCommentAutoGenerated" : true
+    },
+    "glutes" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "glúteos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "fessiers"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "臀部"
+          }
+        }
+      }
+    },
     "Go Again" : {
       "comment" : "A button that starts a new session.",
       "isCommentAutoGenerated" : true,
@@ -4677,6 +5590,50 @@
         }
       }
     },
+    "hamstrings" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "isquiotibiales"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ischio-jambiers"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "腘绳肌"
+          }
+        }
+      }
+    },
+    "hands" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "manos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "mains"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "双手"
+          }
+        }
+      }
+    },
     "Hard" : {
       "comment" : "A label for a difficulty level of 3.",
       "isCommentAutoGenerated" : true,
@@ -4697,6 +5654,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "困难"
+          }
+        }
+      }
+    },
+    "head" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "cabeza"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tête"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "头部"
           }
         }
       }
@@ -4741,6 +5720,94 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "帮助"
+          }
+        }
+      }
+    },
+    "Here's a gentle %lld-minute routine for your %@." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aquí tienes una rutina suave de %lld minutos para tu zona: %@."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voici une routine douce de %lld minutes pour votre zone : %@."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "这是针对你的%2$@的 %1$lld 分钟轻柔练习。"
+          }
+        }
+      }
+    },
+    "Here's a gentle %lld-minute routine." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aquí tienes una rutina suave de %lld minutos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voici une routine douce de %lld minutes."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "这是一套 %lld 分钟的轻柔练习。"
+          }
+        }
+      }
+    },
+    "hip flexors" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "flexores de la cadera"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "fléchisseurs de la hanche"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "髋屈肌"
+          }
+        }
+      }
+    },
+    "hips" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "caderas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "hanches"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "髋部"
           }
         }
       }
@@ -4813,6 +5880,9 @@
         }
       }
     },
+    "Hold a card to reorder" : {
+
+    },
     "How far did you get?" : {
       "localizations" : {
         "es" : {
@@ -4831,6 +5901,139 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "你做到了什么程度？"
+          }
+        }
+      }
+    },
+    "I can help you find stretches and breathing exercises." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Puedo ayudarte a encontrar estiramientos y ejercicios de respiración."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je peux vous aider à trouver des étirements et des exercices de respiration."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "我可以帮你找到拉伸和呼吸练习。"
+          }
+        }
+      }
+    },
+    "I couldn't find gentle stretches for that." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No encontré estiramientos suaves para eso."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je n'ai pas trouvé d'étirements doux pour cela."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "没有找到适合的轻柔拉伸动作。"
+          }
+        }
+      }
+    },
+    "I couldn't find stretches for that yet." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Todavía no encontré estiramientos para eso."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je n'ai pas encore trouvé d'étirements pour cela."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暂时还没有找到适合的拉伸动作。"
+          }
+        }
+      }
+    },
+    "I understand — show gentle stretches anyway" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lo entiendo: mostrar estiramientos suaves de todos modos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je comprends : afficher quand même des étirements doux"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "我明白了，仍然显示轻柔拉伸"
+          }
+        }
+      }
+    },
+    "I'm not sure what “%@” means. Did you mean one of these?" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No sé bien qué significa «%@». ¿Querías decir alguno de estos?"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je ne suis pas sûr de ce que « %@ » veut dire. Tu voulais dire l'un de ceux-ci ?"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "我不太确定“%@”是什么意思。你是指下面哪一个？"
+          }
+        }
+      }
+    },
+    "If the pain is severe or came on suddenly, please call emergency services." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si el dolor es intenso o apareció de repente, llama a los servicios de emergencia."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si la douleur est intense ou est apparue soudainement, appelez les services d'urgence."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "如果疼痛剧烈或突然出现，请拨打紧急服务电话。"
           }
         }
       }
@@ -4854,6 +6057,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "吸气"
+          }
+        }
+      }
+    },
+    "inner thighs" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "muslos internos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "cuisses internes"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大腿内侧"
           }
         }
       }
@@ -4926,6 +6151,28 @@
         }
       }
     },
+    "jaw" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "mandíbula"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "mâchoire"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下颌"
+          }
+        }
+      }
+    },
     "Join Leaderboard" : {
       "comment" : "A button that joins a leaderboard.",
       "isCommentAutoGenerated" : true,
@@ -4973,6 +6220,14 @@
           }
         }
       }
+    },
+    "Jumps to the next part of the tour" : {
+      "comment" : "A hint for the skip button.",
+      "isCommentAutoGenerated" : true
+    },
+    "Just for this session" : {
+      "comment" : "A description of a routine that's pinned to Today.",
+      "isCommentAutoGenerated" : true
     },
     "Keep as my Today routine" : {
       "comment" : "A label for a toggle that lets the user save their",
@@ -5062,6 +6317,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "语言"
+          }
+        }
+      }
+    },
+    "lats" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "dorsales"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "grands dorsaux"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "背阔肌"
           }
         }
       }
@@ -5203,6 +6480,28 @@
         }
       }
     },
+    "Let go to send. Slide away to cancel." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suelta para enviar. Desliza para cancelar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Relâchez pour envoyer. Glissez pour annuler."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "松开即可发送。滑开即可取消。"
+          }
+        }
+      }
+    },
     "Level" : {
       "comment" : "Levels start at 1, not 0.",
       "isCommentAutoGenerated" : true,
@@ -5223,6 +6522,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "等级"
+          }
+        }
+      }
+    },
+    "Listening…" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Escuchando…"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Écoute…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在聆听…"
           }
         }
       }
@@ -5297,6 +6618,50 @@
         }
       }
     },
+    "lower back" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "zona lumbar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "bas du dos"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下背部"
+          }
+        }
+      }
+    },
+    "Lower back" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zona lumbar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bas du dos"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下背部"
+          }
+        }
+      }
+    },
     "Medical disclaimer. %@" : {
       "comment" : "A note that provides a disclaimer about the app's medical content.",
       "isCommentAutoGenerated" : true,
@@ -5345,6 +6710,10 @@
         }
       }
     },
+    "min" : {
+      "comment" : "A unit of measurement for minutes.",
+      "isCommentAutoGenerated" : true
+    },
     "Minutes" : {
       "localizations" : {
         "es" : {
@@ -5366,6 +6735,10 @@
           }
         }
       }
+    },
+    "MINUTES" : {
+      "comment" : "A caption displayed alongside a user's minutes.",
+      "isCommentAutoGenerated" : true
     },
     "Minutes Logged" : {
       "comment" : "A label that displays the number of minutes logged.",
@@ -5437,6 +6810,9 @@
           }
         }
       }
+    },
+    "More rounds" : {
+
     },
     "Move safely" : {
       "localizations" : {
@@ -5526,6 +6902,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "我的连续记录"
+          }
+        }
+      }
+    },
+    "neck" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "cuello"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nuque"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "颈部"
           }
         }
       }
@@ -6017,6 +7415,10 @@
         }
       }
     },
+    "Not Now" : {
+      "comment" : "A button that dismisses a tour without starting it.",
+      "isCommentAutoGenerated" : true
+    },
     "Not signed in" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -6088,6 +7490,28 @@
         }
       }
     },
+    "obliques" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "oblicuos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "obliques"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "腹斜肌"
+          }
+        }
+      }
+    },
     "OK" : {
       "comment" : "A button that dismisses an alert.",
       "isCommentAutoGenerated" : true,
@@ -6135,6 +7559,31 @@
           }
         }
       }
+    },
+    "Open Settings" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir Ajustes"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir Réglages"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "打开设置"
+          }
+        }
+      }
+    },
+    "Opens every day on Today" : {
+
     },
     "Optional. You'd appear under a made-up name — never your real name or email — with your points, streak and minutes. Leave any time." : {
       "comment" : "The description of the leaderboard.",
@@ -6513,6 +7962,10 @@
         }
       }
     },
+    "POINTS" : {
+      "comment" : "A caption displayed alongside a user's points.",
+      "isCommentAutoGenerated" : true
+    },
     "points earned" : {
       "localizations" : {
         "es" : {
@@ -6601,6 +8054,10 @@
           }
         }
       }
+    },
+    "Premade" : {
+      "comment" : "A heading for premade routines.",
+      "isCommentAutoGenerated" : true
     },
     "Premade Routines" : {
       "localizations" : {
@@ -6788,6 +8245,28 @@
         }
       }
     },
+    "quads" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "cuádriceps"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "quadriceps"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "股四头肌"
+          }
+        }
+      }
+    },
     "Quick Session" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -6836,7 +8315,6 @@
       }
     },
     "Recommended for You" : {
-      "extractionState" : "stale",
       "localizations" : {
         "es" : {
           "stringUnit" : {
@@ -7140,6 +8618,7 @@
     },
     "Round %lld / %lld" : {
       "comment" : "A label displaying the current round number and the total number of rounds.",
+      "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "en" : {
@@ -7168,8 +8647,24 @@
         }
       }
     },
+    "Round %lld of %lld" : {
+      "comment" : "A subheading that displays the current round number during a breathing session. The first argument is the current round number. The second argument is the total number of rounds in the session.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Round %1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "rounds" : {
+
+    },
     "Rounds:" : {
       "comment" : "A label displayed above a stepper that lets the user select the number of rounds.",
+      "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "es" : {
@@ -7417,6 +8912,10 @@
           }
         }
       }
+    },
+    "See all" : {
+      "comment" : "A button label that says \"See all\"",
+      "isCommentAutoGenerated" : true
     },
     "Seed exercises will load on first launch." : {
       "localizations" : {
@@ -7784,6 +9283,28 @@
         }
       }
     },
+    "shins" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "espinillas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tibias"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "胫骨前侧"
+          }
+        }
+      }
+    },
     "Short exhale ratio to boost alertness and mental clarity." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -7803,6 +9324,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "短促的呼气比例，可提升警觉性和思维清晰度。"
+          }
+        }
+      }
+    },
+    "shoulders" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "hombros"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "épaules"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "肩膀"
           }
         }
       }
@@ -7829,6 +9372,10 @@
           }
         }
       }
+    },
+    "Show Me Around" : {
+      "comment" : "A button title that starts a tour.",
+      "isCommentAutoGenerated" : true
     },
     "Show Streak Emoji 🔥" : {
       "comment" : "A toggle that lets users show or hide the emoji for streaks.",
@@ -8279,6 +9826,28 @@
         }
       }
     },
+    "Speak" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hablar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parler"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "说话"
+          }
+        }
+      }
+    },
     "Spend %lld points on a streak saver?" : {
       "comment" : "A confirmation dialog that appears when the user buys a streak saver. The argument is the cost of the streak saver.",
       "isCommentAutoGenerated" : true,
@@ -8375,6 +9944,10 @@
         }
       }
     },
+    "Start Exploring" : {
+      "comment" : "A button title that starts the user's tour.",
+      "isCommentAutoGenerated" : true
+    },
     "Start First Check-In" : {
       "comment" : "A button that starts a new check-in.",
       "isCommentAutoGenerated" : true,
@@ -8401,6 +9974,7 @@
     },
     "Starts your day automatically · off = just for today" : {
       "comment" : "A description of the \"Keep as my routine\" toggle.",
+      "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "es" : {
@@ -8523,6 +10097,28 @@
         }
       }
     },
+    "Stiff neck" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuello rígido"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nuque raide"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "脖子僵硬"
+          }
+        }
+      }
+    },
     "Stop" : {
       "comment" : "A button to stop the current session.",
       "isCommentAutoGenerated" : true,
@@ -8543,6 +10139,72 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "停止"
+          }
+        }
+      }
+    },
+    "Stop and send" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detener y enviar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arrêter et envoyer"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "停止并发送"
+          }
+        }
+      }
+    },
+    "Stop if anything hurts sharply." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detente si algo te duele de forma aguda."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arrêtez si quelque chose provoque une douleur vive."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "如果感到剧烈疼痛，请立即停止。"
+          }
+        }
+      }
+    },
+    "Stop immediately if anything feels off." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detente de inmediato si algo no se siente bien."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arrêtez immédiatement si quelque chose ne va pas."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "如果感觉有任何不适，请立即停止。"
           }
         }
       }
@@ -8593,6 +10255,10 @@
           }
         }
       }
+    },
+    "STREAK" : {
+      "comment" : "The caption for the streak stat in the profile header.",
+      "isCommentAutoGenerated" : true
     },
     "Streak Calendar" : {
       "extractionState" : "stale",
@@ -8731,6 +10397,10 @@
         }
       }
     },
+    "Swipe right to pin to Today, left to edit or share." : {
+      "comment" : "A description of the swipe-to-pin and swipe-to-edit",
+      "isCommentAutoGenerated" : true
+    },
     "System Default" : {
       "localizations" : {
         "es" : {
@@ -8774,6 +10444,10 @@
           }
         }
       }
+    },
+    "Tap a muscle, then tap it again for stretches" : {
+      "comment" : "A description of the body map interface.",
+      "isCommentAutoGenerated" : true
     },
     "Tap a sore spot for muscles · drag to rotate" : {
       "comment" : "A description of how to interact with a 3D body model.",
@@ -8867,6 +10541,32 @@
         }
       }
     },
+    "Tap the mic again to send." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toca el micrófono otra vez para enviar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Touchez à nouveau le micro pour envoyer."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再次点按麦克风即可发送。"
+          }
+        }
+      }
+    },
+    "Tap to preview" : {
+      "comment" : "A description of the action to take when tapping the breathing circle.",
+      "isCommentAutoGenerated" : true
+    },
     "Target Body Parts" : {
       "comment" : "A label displayed above a list of body parts.",
       "isCommentAutoGenerated" : true,
@@ -8911,6 +10611,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "目标部位"
+          }
+        }
+      }
+    },
+    "Tell me where you feel it or what you'd like — for example, \"stiff neck\" or \"help me sleep\"." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuéntame dónde lo sientes o qué te gustaría, por ejemplo, \"cuello rígido\" o \"ayúdame a dormir\"."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dites-moi où vous le ressentez ou ce que vous souhaitez, par exemple « nuque raide » ou « aide-moi à dormir »."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "告诉我哪里不舒服，或者你想要什么，例如“脖子僵硬”或“帮我入睡”。"
           }
         }
       }
@@ -9229,6 +10951,28 @@
         }
       }
     },
+    "This sounds like more than everyday tightness. It's worth checking with a doctor before stretching." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esto parece algo más que la tensión habitual. Conviene consultar a un médico antes de estirar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cela semble plus qu'une simple raideur du quotidien. Il vaut mieux consulter un médecin avant de vous étirer."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "这听起来不只是日常的紧绷。拉伸之前最好先咨询医生。"
+          }
+        }
+      }
+    },
     "This Week" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -9251,6 +10995,32 @@
           }
         }
       }
+    },
+    "Tight hips" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Caderas tensas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hanches tendues"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "髋部紧绷"
+          }
+        }
+      }
+    },
+    "Today" : {
+      "comment" : "Name of the tab that shows the main view of the app.",
+      "isCommentAutoGenerated" : true
     },
     "Today's session" : {
       "comment" : "A title describing the view that appears when the",
@@ -9369,6 +11139,18 @@
         }
       }
     },
+    "Total time" : {
+      "comment" : "A label for the total time of a workout.",
+      "isCommentAutoGenerated" : true
+    },
+    "Total time, %lld minutes" : {
+      "comment" : "A11y label for the time tile",
+      "isCommentAutoGenerated" : true
+    },
+    "Tour" : {
+      "comment" : "Name of the tab in the tour.",
+      "isCommentAutoGenerated" : true
+    },
     "Track Progress" : {
       "localizations" : {
         "es" : {
@@ -9387,6 +11169,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "追踪进度"
+          }
+        }
+      }
+    },
+    "triceps" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tríceps"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "triceps"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "肱三头肌"
           }
         }
       }
@@ -9434,6 +11238,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "类型"
+          }
+        }
+      }
+    },
+    "Type or tap the mic…" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Escribe o toca el micrófono…"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Écrivez ou touchez le micro…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "输入文字或点按麦克风…"
           }
         }
       }
@@ -9578,6 +11404,28 @@
         }
       }
     },
+    "upper back" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "espalda alta"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "haut du dos"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "上背部"
+          }
+        }
+      }
+    },
     "Use %@ to unlock the app." : {
       "comment" : "A description of the biometric authentication method that is required to unlock the app.",
       "isCommentAutoGenerated" : true,
@@ -9690,6 +11538,50 @@
         }
       }
     },
+    "Voice is ready — hold again to talk." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La voz está lista: mantén pulsado otra vez para hablar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La voix est prête — maintenez à nouveau pour parler."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "语音已就绪——再次按住即可说话。"
+          }
+        }
+      }
+    },
+    "Voice isn't available right now — you can type instead." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La voz no está disponible ahora mismo; puedes escribir."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La voix n’est pas disponible pour le moment — vous pouvez écrire à la place."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "语音暂时不可用——你可以改为输入文字。"
+          }
+        }
+      }
+    },
     "We'll personalise your experience." : {
       "comment" : "A description of the feature that will personalise the user's experience.",
       "isCommentAutoGenerated" : true,
@@ -9761,6 +11653,10 @@
           }
         }
       }
+    },
+    "What next?" : {
+      "comment" : "Section title for the \"What next?\" section in the mini-routine review view.",
+      "isCommentAutoGenerated" : true
     },
     "What should we call you?" : {
       "comment" : "A heading for the name entry screen.",
@@ -10088,6 +11984,14 @@
           }
         }
       }
+    },
+    "Your picks" : {
+      "comment" : "The title of the view that shows the user's",
+      "isCommentAutoGenerated" : true
+    },
+    "Your Routines" : {
+      "comment" : "A heading for the user's routines.",
+      "isCommentAutoGenerated" : true
     },
     "Your saved data couldn't be opened, so this session is running in a temporary mode — anything you do now will be lost when you close the app. Reopening the app again may restore normal saving." : {
       "comment" : "A message displayed in an alert when the app can't",

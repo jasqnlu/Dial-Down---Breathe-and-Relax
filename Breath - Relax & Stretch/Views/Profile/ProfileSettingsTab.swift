@@ -12,6 +12,7 @@ struct ProfileSettingsTab: View {
     @AppStorage("onboardingGoals")      private var goalsStr = ""
     @AppStorage(AppLanguage.storageKey) private var appLanguage = AppLanguage.system.rawValue
     @AppStorage("voiceCuesEnabled")     private var voiceCuesEnabled = false
+    @AppStorage(BreathingSounds.storageKey) private var breathingSoundsEnabled = true
     @AppStorage("autoSkipGetReadyCountdown") private var autoSkipGetReadyCountdown = false
     @AppStorage("calendarSyncEnabled")  private var calendarSyncEnabled = false
     @State private var legalDocument: LegalDocument?
@@ -73,24 +74,32 @@ struct ProfileSettingsTab: View {
                         Text("\(profile.streak)")
                     } label: {
                         Label("Current Streak", systemImage: "flame.fill")
+                            .pastelTint(.pastel(for: "flame.fill"))
+                            .labelStyle(LuminaPastelLabelStyle())
                     }
                     LabeledContent {
                         Text("\(profile.streakFreezeTokens) / \(GamificationService.maxSavers)")
                     } label: {
                         Label("Streak Savers", systemImage: "shield.lefthalf.filled")
+                            .pastelTint(.pastel(for: "shield.lefthalf.filled"))
+                            .labelStyle(LuminaPastelLabelStyle())
                     }
                     LabeledContent {
                         Text("\(profile.spendablePoints)")
                             .accessibilityIdentifier("settings.spendablePoints")
                     } label: {
                         Label("Points to Spend", systemImage: "star.circle.fill")
+                            .pastelTint(.pastel(for: "star.circle.fill"))
+                            .labelStyle(LuminaPastelLabelStyle())
                     }
                     Button {
                         confirmingSaverPurchase = true
                     } label: {
                         Label("Buy Streak Saver — \(GamificationService.saverCost) pts",
                               systemImage: "plus.circle.fill")
-                            .foregroundStyle(GamificationService.canBuySaver(profile) ? Color.accentColor : Color.secondary)
+                            .pastelTint(.pastel(for: "plus.circle.fill"))
+                            .labelStyle(LuminaPastelLabelStyle())
+                            .foregroundStyle(Color.luminaOnSurface)
                             .opacity(GamificationService.canBuySaver(profile) ? 1 : 0.4)
                     }
                     .disabled(!GamificationService.canBuySaver(profile))
@@ -118,30 +127,26 @@ struct ProfileSettingsTab: View {
                         let selected = selectedGoals.contains(goal.id)
                         Button { toggleGoal(goal.id) } label: {
                             HStack(spacing: 8) {
-                                Image(systemName: goal.icon)
-                                    .font(.subheadline)
-                                    .foregroundStyle(selected ? Color.accentColor : .secondary)
+                                LuminaIconBadge(systemName: goal.icon, size: 26)
                                 Text(goal.label)
-                                    .font(.subheadline)
-                                    .foregroundStyle(selected ? Color.accentColor : .primary)
+                                    .font(.subheadline.weight(.medium))
+                                    .foregroundStyle(Color.luminaOnSurface)
                                 Spacer(minLength: 0)
                                 if selected {
                                     Image(systemName: "checkmark")
-                                        .font(.caption.weight(.semibold))
-                                        .foregroundStyle(Color.accentColor)
+                                        .font(.caption.weight(.bold))
+                                        .foregroundStyle(Color.luminaOnSurface)
                                 }
                             }
                             .padding(.horizontal, 12)
                             .padding(.vertical, 10)
                             .background(
-                                selected
-                                    ? Color.accentColor.opacity(0.10)
-                                    : Color(.secondarySystemFill),
-                                in: RoundedRectangle(cornerRadius: LuminaRadius.badge)
+                                Color.luminaContainer,
+                                in: RoundedRectangle(cornerRadius: LuminaRadius.badge, style: .continuous)
                             )
                             .overlay(
-                                RoundedRectangle(cornerRadius: LuminaRadius.badge)
-                                    .strokeBorder(selected ? Color.accentColor : Color.clear, lineWidth: 1.5)
+                                RoundedRectangle(cornerRadius: LuminaRadius.badge, style: .continuous)
+                                    .strokeBorder(selected ? Color.luminaOnSurface : Color.clear, lineWidth: 1.5)
                             )
                         }
                         .buttonStyle(.plain)
@@ -169,6 +174,8 @@ struct ProfileSettingsTab: View {
                     }
                 } label: {
                     Label("Language", systemImage: "globe")
+                        .pastelTint(.pastel(for: "globe"))
+                        .labelStyle(LuminaPastelLabelStyle())
                 }
                 .accessibilityIdentifier("settings.language")
             } header: {
@@ -181,22 +188,34 @@ struct ProfileSettingsTab: View {
             Section {
                 Toggle(isOn: $voiceCuesEnabled) {
                     Label("Voice Cues", systemImage: "waveform")
+                        .pastelTint(.pastel(for: "waveform"))
+                        .labelStyle(LuminaPastelLabelStyle())
                 }
+                Toggle(isOn: $breathingSoundsEnabled) {
+                    Label("Breathing Sounds", systemImage: "bell")
+                        .pastelTint(.pastel(for: "bell"))
+                        .labelStyle(LuminaPastelLabelStyle())
+                }
+                .accessibilityIdentifier("settings.breathingSounds")
                 Toggle(isOn: $autoSkipGetReadyCountdown) {
                     Label("Auto-Skip Get-Ready Countdown", systemImage: "forward.end")
+                        .pastelTint(.pastel(for: "forward.end"))
+                        .labelStyle(LuminaPastelLabelStyle())
                 }
             } header: {
                 Text("Session")
                     .font(.luminaLabel)
                     .foregroundStyle(Color.luminaOnSurfaceVariant)
             } footer: {
-                Text("Announces exercise names and breathing phases aloud during sessions. Auto-skip jumps straight into each exercise without the 3-2-1 countdown.")
+                Text("Announces exercise names and breathing phases aloud during sessions. Breathing sounds play a soft tone at each inhale, hold and exhale in the Breathe tab. Auto-skip jumps straight into each exercise without the 3-2-1 countdown.")
             }
 
             // Reminders
             Section("Reminders") {
                 Toggle(isOn: $notificationsEnabled) {
                     Label("Daily Reminders", systemImage: "bell.badge")
+                        .pastelTint(.pastel(for: "bell.badge"))
+                        .labelStyle(LuminaPastelLabelStyle())
                 }
                 .onChange(of: notificationsEnabled) { _, enabled in
                     Task {
@@ -247,10 +266,10 @@ struct ProfileSettingsTab: View {
                                         .font(.caption.weight(.semibold))
                                         .frame(width: 34, height: 34)
                                         .background(
-                                            selected ? Color.accentColor : Color(.secondarySystemFill),
+                                            selected ? Color.luminaPrimary : Color.luminaContainer,
                                             in: Circle()
                                         )
-                                        .foregroundStyle(selected ? .white : .primary)
+                                        .foregroundStyle(selected ? Color.luminaOnPrimary : Color.luminaOnSurface)
                                 }
                                 .buttonStyle(.plain)
                                 .accessibilityLabel(fullDayName(day))
@@ -268,11 +287,15 @@ struct ProfileSettingsTab: View {
                     Task { await HealthKitService.shared.requestAuthorization() }
                 } label: {
                     Label("Connect Apple Health", systemImage: "heart.fill")
-                        .foregroundStyle(.red)
+                        .pastelTint(.pastelPink)
+                        .labelStyle(LuminaPastelLabelStyle())
+                        .foregroundStyle(Color.luminaOnSurface)
                 }
 
                 Toggle(isOn: $calendarSyncEnabled) {
                     Label("Add Sessions to Calendar", systemImage: "calendar")
+                        .pastelTint(.pastel(for: "calendar"))
+                        .labelStyle(LuminaPastelLabelStyle())
                 }
                 .onChange(of: calendarSyncEnabled) { _, enabled in
                     if enabled {
@@ -294,6 +317,8 @@ struct ProfileSettingsTab: View {
             Section("Data") {
                 NavigationLink(destination: DataExportView()) {
                     Label("Export Data", systemImage: "square.and.arrow.up")
+                        .pastelTint(.pastel(for: "square.and.arrow.up"))
+                        .labelStyle(LuminaPastelLabelStyle())
                 }
                 NavigationLink {
                     ContentUnavailableView(
@@ -304,6 +329,8 @@ struct ProfileSettingsTab: View {
                     .navigationTitle("Privacy & Data")
                 } label: {
                     Label("Privacy & Data", systemImage: "hand.raised")
+                        .pastelTint(.pastel(for: "hand.raised"))
+                        .labelStyle(LuminaPastelLabelStyle())
                 }
             }
 
@@ -313,6 +340,8 @@ struct ProfileSettingsTab: View {
                     ScrollView {
                         VStack(alignment: .leading, spacing: 16) {
                             Label("Move safely", systemImage: "heart.text.square")
+                                .pastelTint(.pastel(for: "heart.text.square"))
+                                .labelStyle(LuminaPastelLabelStyle())
                                 .font(.headline)
                             Text(Safety.disclaimer)
                                 .font(.callout)
@@ -333,6 +362,8 @@ struct ProfileSettingsTab: View {
                     .navigationBarTitleDisplayMode(.inline)
                 } label: {
                     Label("Health & Safety", systemImage: "cross.case")
+                        .pastelTint(.pastel(for: "cross.case"))
+                        .labelStyle(LuminaPastelLabelStyle())
                 }
             }
 
@@ -342,6 +373,8 @@ struct ProfileSettingsTab: View {
                     tourCoordinator.restart()
                 } label: {
                     Label("Restart App Tutorial", systemImage: "questionmark.circle")
+                        .pastelTint(.pastel(for: "questionmark.circle"))
+                        .labelStyle(LuminaPastelLabelStyle())
                 }
             }
             .tourAnchor("profile.restartTour")
@@ -354,15 +387,20 @@ struct ProfileSettingsTab: View {
                 }
                 Link(destination: URL(string: "https://github.com/jasqnlu/Breath-Relax-Stretch")!) {
                     Label("View on GitHub", systemImage: "curlybraces")
+                        .pastelTint(.pastel(for: "curlybraces"))
+                        .labelStyle(LuminaPastelLabelStyle())
                 }
                 Button {
                     legalDocument = .credits
                 } label: {
                     Label("Credits", systemImage: "text.book.closed")
+                        .pastelTint(.pastel(for: "text.book.closed"))
+                        .labelStyle(LuminaPastelLabelStyle())
                 }
             }
         }
         .listRowBackground(Color.luminaCardFill)
+        .tint(Color.luminaPrimary)
         .sheet(item: $legalDocument) { document in
             LegalDocumentView(document: document)
         }

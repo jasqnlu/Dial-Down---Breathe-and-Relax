@@ -8,7 +8,7 @@ final class RegistrationFlowUITests: XCTestCase {
     /// duplicate `-key value` pairs win, so `extra` is appended after the baseline.
     private func launch(_ extra: [String] = []) -> XCUIApplication {
         let app = XCUIApplication()
-        let baseline = ["-hasCompletedOnboarding", "YES",
+        let baseline = ["-carousel.paused", "YES", "-appLanguage", "en", "-hasCompletedOnboarding", "YES",
                         "-auth.anonymousID", UUID().uuidString,
                         "-auth.isSignedIn", "YES",
                         "-auth.provider", "email",
@@ -85,11 +85,13 @@ final class RegistrationFlowUITests: XCTestCase {
     /// Fresh install: showcase pages appear, Skip jumps to the goal picker.
     func testFreshInstallShowsShowcaseAndSkipWorks() {
         let app = XCUIApplication()
-        app.launchArguments += ["-hasCompletedOnboarding", "NO",
+        app.launchArguments += ["-carousel.paused", "YES", "-appLanguage", "en", "-hasCompletedOnboarding", "NO",
                                 "-auth.isSignedIn", "NO",
                                 "-auth.anonymousID", UUID().uuidString]
         app.launch()
         XCTAssertTrue(app.buttons["Next"].waitForExistence(timeout: 15))
+        app.buttons["Next"].tap()                       // language -> welcome
+        XCTAssertTrue(app.buttons["Next"].waitForExistence(timeout: 5))
         app.buttons["Next"].tap()                       // -> showcase 1
         XCTAssertTrue(app.buttons["Skip"].waitForExistence(timeout: 5))
         attach(app, "4-showcase-1")

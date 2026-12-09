@@ -12,6 +12,9 @@ struct ExerciseListView: View {
     @State private var visibleSearchCount = ExerciseSearchResults.pageSize
     @FocusState private var isSearchFocused: Bool
     @EnvironmentObject private var pickingSession: ExercisePickingSession
+    /// The Exercises tab's Areas / Body switch. Nil outside the tab (previews),
+    /// which shows the plain title + count instead.
+    var mode: Binding<ExercisesMode>? = nil
 
     private var normalizedSearchText: String {
         searchText.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -115,6 +118,9 @@ struct ExerciseListView: View {
                 ExerciseGraphView(exercises: difficultyAndDurationFilteredExercises, typeFilter: selectedType) { exercise in
                     selectedExercise = exercise
                 }
+                // Panned/zoomed bubbles stay inside the map's own area
+                // instead of sliding over the header.
+                .clipped()
             } else {
                 ScrollView {
                     LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 12) {
@@ -164,17 +170,26 @@ struct ExerciseListView: View {
         visibleSearchCount = ExerciseSearchResults.pageSize
     }
 
-    /// The whole header row lives inside one `GlassEffectContainer` so the
-    /// search bar, filter button, and select button read as one continuous
-    /// glass surface (per Apple's intended Liquid Glass compositing) rather
-    /// than three separately-lit panes — the same convention the Today hero
-    /// buttons and `CustomTabBar` already established
-    /// (docs/superpowers/specs/2026-09-05-liquid-glass-today-redesign-design.md).
+    /// Large title + count, the search row, and quick type chips — the
+    /// seperate-main restyle's header (no Liquid Glass container anymore).
     private var header: some View {
-        GlassEffectContainer(spacing: 10) {
+        VStack(alignment: .leading, spacing: 12) {
+            if let mode {
+                ExercisesTitleRow(mode: mode, subtitle: "\(exercises.count) exercises")
+            } else {
+                HStack(alignment: .firstTextBaseline) {
+                    Text("Exercises")
+                        .font(.luminaDisplay)
+                        .tracking(-0.6)
+                    Spacer()
+                    Text("\(exercises.count) total")
+                        .font(.luminaCaption)
+                        .foregroundStyle(Color.luminaOnSurfaceVariant)
+                }
+            }
+
             HStack(spacing: 10) {
                 searchBar
-                    .tourAnchor("exercises.search")
 
                 Button {
                     showingFilterSheet = true
@@ -184,10 +199,10 @@ struct ExerciseListView: View {
                           : "line.3.horizontal.decrease.circle")
                         .labelStyle(.iconOnly)
                         .font(.title3)
-                        .foregroundStyle(hasActiveFilters ? Color.luminaPrimary : Color.luminaOnSurfaceVariant)
+                        .foregroundStyle(hasActiveFilters ? Color.onPastel : Color.luminaOnSurfaceVariant)
                         .frame(width: 36, height: 36)
                 }
-                .glassEffect(hasActiveFilters ? .regular.tint(Color.luminaPrimary.opacity(0.16)) : .regular, in: Circle())
+                .background(hasActiveFilters ? Color.pastelMint : Color.luminaContainer, in: Circle())
                 .accessibilityIdentifier("exerciseFilterButton")
 
                 // Standalone entry into picking mode — no Customize context, so
@@ -206,29 +221,46 @@ struct ExerciseListView: View {
                           systemImage: pickingSession.isActive ? "xmark.circle" : "checkmark.circle")
                         .labelStyle(.iconOnly)
                         .font(.title3)
-                        .foregroundStyle(pickingSession.isActive ? Color.luminaPrimary : Color.luminaOnSurfaceVariant)
+                        .foregroundStyle(pickingSession.isActive ? Color.onPastel : Color.luminaOnSurfaceVariant)
                         .frame(width: 36, height: 36)
                 }
-                .glassEffect(pickingSession.isActive ? .regular.tint(Color.luminaPrimary.opacity(0.16)) : .regular, in: Circle())
+                .background(pickingSession.isActive ? Color.pastelMint : Color.luminaContainer, in: Circle())
                 .accessibilityIdentifier("exerciseSelectToggle")
             }
+            .tourAnchor("exercises.search")
+
+            typeChips
         }
         .padding(.horizontal)
         .padding(.top, 8)
-        .padding(.bottom, 4)
+        .padding(.bottom, 6)
     }
 
-    /// Real Liquid Glass (`.glassEffect`), replacing the previous hand-rolled
-    /// approximation (an opaque capsule fill + a gradient `strokeBorder` +
-    /// two colored shadows). The deployment target is iOS 26, so the actual
-    /// API is available — no need to keep faking the look.
+    /// Quick type filter, mirroring the filter sheet's Type section (both
+    /// bind `selectedType`, so they stay in sync).
+    private var typeChips: some View {
+        ScrollView(.horizontal, showsIndicators: false) {
+            HStack(spacing: 8) {
+                LuminaChip(title: "All", isSelected: selectedType == nil) { selectedType = nil }
+                ForEach(ExerciseType.allCases, id: \.self) { type in
+                    LuminaChip(title: type.rawValue, isSelected: selectedType == type) {
+                        selectedType = selectedType == type ? nil : type
+                    }
+                }
+            }
+        }
+        .scrollClipDisabled()
+    }
+
+    /// A flat iOS-style search field (neutral gray rounded rect, gray
+    /// glyph) — the seperate-main restyle replaced the amber-tinted glass.
     private var searchBar: some View {
         HStack(spacing: 10) {
             Image(systemName: "magnifyingglass")
-                .foregroundStyle(Color.luminaPrimary.opacity(0.95))
+                .foregroundStyle(Color.luminaOnSurfaceVariant)
 
             TextField("Search exercises", text: $searchText)
-                .font(.luminaLabel)
+                .font(.luminaSubheadline)
                 .textInputAutocapitalization(.never)
                 .autocorrectionDisabled()
                 .submitLabel(.search)
@@ -248,7 +280,7 @@ struct ExerciseListView: View {
         .frame(maxWidth: .infinity)
         .frame(height: 36)
         .padding(.horizontal, 12)
-        .glassEffect(.regular.tint(Color.luminaPrimary.opacity(0.12)), in: Capsule())
+        .background(Color.luminaContainer, in: RoundedRectangle(cornerRadius: LuminaRadius.badge, style: .continuous))
         .accessibilityElement(children: .contain)
     }
 }
@@ -270,11 +302,11 @@ struct ExerciseListView: View {
 struct PickingBar: View {
     /// Which HomeView tab hosts the screen this bar is attached to —
     /// forwarded to `MiniRoutineReviewView` so its own Customize sheets
-    /// route "Add Exercises" back to the right tab. Defaults to 2
-    /// (Exercises), this bar's original home; `BodyPartExercisesView`
-    /// passes 1 (Body) since it hosts the same bar.
-    var originTab: Int = 2
+    /// route "Add Exercises" back to the right tab. Defaults to Exercises,
+    /// which now also hosts the body map (`BodyPartExercisesView`).
+    var originTab: Int = AppTab.exercises.rawValue
     @EnvironmentObject private var pickingSession: ExercisePickingSession
+    @Environment(\.exercisesViewIsVisible) private var isVisible
     @State private var showingReview = false
 
     private var pickedMinutes: Int {
@@ -282,6 +314,12 @@ struct PickingBar: View {
     }
 
     var body: some View {
+        // The hidden half of the Exercises tab draws no bar at all — otherwise
+        // VoiceOver (and UI tests) find two "Continue" buttons.
+        if isVisible { content }
+    }
+
+    private var content: some View {
         HStack(spacing: 12) {
             VStack(alignment: .leading, spacing: 1) {
                 Text("\(pickingSession.picked.count) exercise\(pickingSession.picked.count == 1 ? "" : "s")")
@@ -312,7 +350,8 @@ struct PickingBar: View {
         }
         .padding(.horizontal, 16)
         .padding(.vertical, 12)
-        .background(.regularMaterial)
+        .background(Color.luminaCardFill)
+        .overlay(alignment: .top) { Rectangle().fill(Color.luminaHairline).frame(height: 0.5) }
         .sheet(isPresented: $showingReview) {
             MiniRoutineReviewView(pickedExercises: pickingSession.picked, originTab: originTab) {
                 pickingSession.cancel()
@@ -389,10 +428,10 @@ struct ExerciseRow: View {
             HStack(spacing: 6) {
                 Text(exercise.type.rawValue)
                     .font(.luminaLabel)
-                    .foregroundStyle(Color.luminaPrimary)
+                    .foregroundStyle(Color.onPastel)
                     .padding(.horizontal, 8)
                     .padding(.vertical, 3)
-                    .background(Color.luminaMintTint, in: Capsule())
+                    .background(Color.pastelBlue, in: Capsule())
 
                 difficultyDots
             }
@@ -422,15 +461,15 @@ struct ExerciseRow: View {
         HStack(alignment: .top, spacing: 5) {
             Image(systemName: "exclamationmark.triangle.fill")
                 .font(.system(size: 10, weight: .semibold))
-                .foregroundStyle(Color.luminaOnOrange)
+                .foregroundStyle(Color.pastelPeach)
             Text(text)
                 .font(.luminaCaption)
-                .foregroundStyle(Color.luminaOnOrange)
+                .foregroundStyle(Color.luminaOnSurface)
                 .lineLimit(2)
         }
         .padding(.horizontal, 8)
         .padding(.vertical, 5)
-        .background(Color.luminaOrange.opacity(0.16), in: RoundedRectangle(cornerRadius: LuminaRadius.tag, style: .continuous))
+        .background(Color.pastelPeach.opacity(0.14), in: RoundedRectangle(cornerRadius: LuminaRadius.tag, style: .continuous))
     }
 }
 
